@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "description": "Fast Azure subscription context switcher",
+  "homepage": "https://github.com/nguyenminhphuong/azcx",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/nguyenminhphuong/azcx/releases/download/v0.1.0/azcx_0.1.0_windows_amd64.zip",
+      "hash": "fa58c077c23d0edf68c0a2ab904a02fc318e1a7ce99b16ecd895c74a347e7fc1"
+    },
+    "arm64": {
+      "url": "https://github.com/nguyenminhphuong/azcx/releases/download/v0.1.0/azcx_0.1.0_windows_arm64.zip",
+      "hash": "bacf5929b17854677241e3ec4d61959408c790c4f5b76936533a3293a0a6b457"
+    }
+  },
+  "bin": "azcx.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/nguyenminhphuong/azcx/releases/download/v$version/azcx_$version_windows_amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/nguyenminhphuong/azcx/releases/download/v$version/azcx_$version_windows_arm64.zip"
+      }
+    }
+  }
+}
